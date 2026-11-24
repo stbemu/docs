@@ -50,4 +50,7 @@ StbEmu non supporta M3U o altre playlist. Supporta solo portali progettati per d
 
 Nella nuova interfaccia Impostazioni, apri [Backup e ripristino](/settings/backup-restore) e usa il selettore di documenti di Android per scegliere un file o una destinazione. Se non è disponibile un selettore, l'app usa le cartelle di backup accessibili e il proprio browser di file. Controlla le autorizzazioni del dispositivo e l'accesso al file selezionato. Prima di ripristinare, verifica il nome del backup e il numero di profili e conferma l'operazione.
 
+
+Puoi anche usare [StbEmu Companion](stbemu-companion/backups.md) per creare o ripristinare backup su un dispositivo StbEmu compatibile e abbinato.
+
 </FAQ>

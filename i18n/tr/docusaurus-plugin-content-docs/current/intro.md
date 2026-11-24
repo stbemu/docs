@@ -13,6 +13,10 @@ Uygulama şu anda Ukraynalı Infomir şirketinin ürettiği çeşitli STB modell
 bunlar arasında MAG 250, MAG 270 ve MAG 322 bulunur. [Emüle edilen cihazlar listesine](/supported-devices) bakın.
 
 :::note
+Bu belgeler **StbEmu 2.0.25 ve sonraki sürümleri** kapsar. Daha eski bir sürüm kullanıyorsanız [Eski sürüm](/tr/legacy/) belgelerini okuyun.
+:::
+
+:::note
 **StbEmu**, tarafsız bir teknolojik araç ve donanım emülatörüdür. Herhangi bir medya,
 oynatma listesi veya yayın portalı sağlamaz, barındırmaz ya da dizine eklemez. Uygulama, kullanıcıların yasal olarak edindikleri kendi içeriklerine erişmeleri için tasarlanmıştır.
 Geliştiricinin herhangi bir üçüncü taraf içerik sağlayıcısıyla bağlantısı yoktur.

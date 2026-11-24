@@ -13,6 +13,10 @@ The application currently supports emulation of several STB models made by the U
 such as MAG 250, MAG 270, and MAG 322. See the [list of emulated devices](/supported-devices).
 
 :::note
+This documentation covers **StbEmu 2.0.25 and later**. If you use an older version, read the [Legacy documentation](/legacy/) instead.
+:::
+
+:::note
 **StbEmu** is a neutral technological tool and hardware emulator. It does not provide, host, or index any media,
 playlists, or streaming portals. The app is designed for users to access their own legally acquired content.
 The developer is not affiliated with any third-party content providers.

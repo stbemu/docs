@@ -50,4 +50,7 @@ StbEmu không hỗ trợ M3U hoặc danh sách phát khác. Ứng dụng chỉ h
 
 Trong giao diện Cài đặt mới, mở [Sao lưu và khôi phục](/settings/backup-restore) và dùng trình chọn tài liệu Android để chọn tệp hoặc nơi lưu. Nếu không có trình chọn, ứng dụng dùng các thư mục sao lưu có thể truy cập và trình duyệt tệp riêng. Kiểm tra quyền thiết bị và khả năng truy cập tệp được chọn. Trước khi khôi phục, kiểm tra tên bản sao lưu cùng số hồ sơ rồi xác nhận thao tác.
 
+
+Bạn cũng có thể dùng [StbEmu Companion](stbemu-companion/backups.md) để tạo hoặc khôi phục bản sao lưu trên thiết bị StbEmu tương thích đã ghép đôi.
+
 </FAQ>

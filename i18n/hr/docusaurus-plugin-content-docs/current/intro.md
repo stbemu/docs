@@ -13,6 +13,10 @@ Aplikacija trenutačno podržava emulaciju nekoliko modela STB uređaja ukrajins
 kao što su MAG 250, MAG 270 i MAG 322. Pogledajte [popis emuliranih uređaja](/supported-devices).
 
 :::note
+Ova dokumentacija odnosi se na **StbEmu 2.0.25 i novije verzije**. Ako upotrebljavate stariju verziju, pročitajte dokumentaciju [Starija verzija](/hr/legacy/).
+:::
+
+:::note
 **StbEmu** je neutralan tehnološki alat i emulator hardvera. Ne pruža, ne pohranjuje niti indeksira medijski sadržaj,
 popise za reprodukciju ni portale za strujanje. Aplikacija je namijenjena pristupu vlastitom zakonito stečenom sadržaju korisnika.
 Razvojni programer nije povezan ni s jednim vanjskim davateljem sadržaja.

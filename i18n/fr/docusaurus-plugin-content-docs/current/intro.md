@@ -13,6 +13,10 @@ L’application permet actuellement d’émuler plusieurs modèles de STB du fab
 comme les MAG 250, MAG 270 et MAG 322. Consultez la [liste des appareils émulés](/supported-devices).
 
 :::note
+Cette documentation concerne **StbEmu 2.0.25 et les versions ultérieures**. Si vous utilisez une version plus ancienne, consultez la documentation [Ancienne version](/fr/legacy/).
+:::
+
+:::note
 **StbEmu** est un outil technologique neutre et un émulateur matériel. Il ne fournit, n’héberge et n’indexe aucun média,
 aucune liste de lecture ni aucun portail de diffusion. L’application permet aux utilisateurs d’accéder à leurs propres contenus acquis légalement.
 Le développeur n’est affilié à aucun fournisseur de contenu tiers.

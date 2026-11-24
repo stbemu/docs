@@ -13,6 +13,10 @@ Appen stöder för närvarande emulering av flera STB-modeller från det ukrains
 till exempel MAG 250, MAG 270 och MAG 322. Se [listan över emulerade enheter](/supported-devices).
 
 :::note
+Den här dokumentationen gäller **StbEmu 2.0.25 och senare**. Om du använder en äldre version ska du läsa dokumentationen [Äldre version](/sv/legacy/).
+:::
+
+:::note
 **StbEmu** är ett neutralt tekniskt verktyg och en hårdvaruemulator. Appen tillhandahåller, lagrar eller indexerar inga medier,
 spellistor eller strömningsportaler. Appen är utformad för att ge användare åtkomst till eget, lagligt anskaffat innehåll.
 Utvecklaren har ingen koppling till externa innehållsleverantörer.

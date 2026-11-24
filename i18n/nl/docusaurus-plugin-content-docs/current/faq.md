@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     Open in de vernieuwde Instellingen [Back-up en herstel](/settings/backup-restore) en gebruik de documentkiezer van Android om een bestand of opslaglocatie te selecteren.
     Als er geen kiezer beschikbaar is, gebruikt de app toegankelijke back-upmappen en zijn eigen bestandsbrowser.
     Controleer de apparaatmachtigingen en de toegang tot het geselecteerde bestand. Controleer vóór het herstellen de back-upnaam en het aantal profielen en bevestig de bewerking.
+
+Je kunt ook [StbEmu Companion](stbemu-companion/backups.md) gebruiken om back-ups te maken of te herstellen op een compatibel, gekoppeld StbEmu-apparaat.
+
 </FAQ>

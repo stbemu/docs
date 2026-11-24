@@ -13,6 +13,10 @@ Aplikasi ini saat ini mendukung emulasi beberapa model STB buatan perusahaan Ukr
 seperti MAG 250, MAG 270, dan MAG 322. Lihat [daftar perangkat yang diemulasi](/supported-devices).
 
 :::note
+Dokumentasi ini mencakup **StbEmu 2.0.25 dan versi yang lebih baru**. Jika Anda menggunakan versi yang lebih lama, baca dokumentasi [Versi lama](/id/legacy/).
+:::
+
+:::note
 **StbEmu** adalah alat teknologi netral dan emulator perangkat keras. Aplikasi ini tidak menyediakan, menghosting, atau mengindeks media,
 daftar putar, maupun portal streaming apa pun. Aplikasi ini dirancang agar pengguna dapat mengakses konten milik mereka yang diperoleh secara legal.
 Pengembang tidak berafiliasi dengan penyedia konten pihak ketiga mana pun.

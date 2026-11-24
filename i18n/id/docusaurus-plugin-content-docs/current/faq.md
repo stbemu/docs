@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     Pada Setelan yang didesain ulang, buka [Pencadangan dan pemulihan](/settings/backup-restore), lalu gunakan pemilih dokumen Android untuk memilih berkas atau lokasi penyimpanan.
     Jika pemilih tidak tersedia, aplikasi menggunakan folder cadangan yang dapat diakses dan peramban berkasnya.
     Periksa izin perangkat dan akses ke berkas yang dipilih. Sebelum memulihkan, tinjau nama cadangan dan jumlah profil, lalu konfirmasikan operasi.
+
+Anda juga dapat menggunakan [StbEmu Companion](stbemu-companion/backups.md) untuk membuat atau memulihkan cadangan pada perangkat StbEmu yang kompatibel dan telah dipasangkan.
+
 </FAQ>

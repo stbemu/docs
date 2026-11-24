@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     En la interfaz de ajustes rediseñada, abre [Copia de seguridad y restauración](/settings/backup-restore) y usa el selector de documentos de Android para elegir un archivo o una ubicación donde guardarlo.
     Si no hay un selector disponible, la aplicación usa las carpetas de copias de seguridad accesibles y su explorador de archivos.
     Comprueba los permisos del dispositivo y el acceso al archivo seleccionado. Antes de restaurar, revisa el nombre de la copia de seguridad y el número de perfiles y confirma la operación.
+
+También puedes usar [StbEmu Companion](stbemu-companion/backups.md) para crear o restaurar copias de seguridad en un dispositivo StbEmu compatible y vinculado.
+
 </FAQ>

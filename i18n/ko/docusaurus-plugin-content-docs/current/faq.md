@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     새로 설계된 설정에서 [백업 및 복원](/settings/backup-restore)를 열고 Android 문서 선택기에서 파일이나 저장 위치를 선택하세요.
     문서 선택기를 사용할 수 없으면 앱에서 접근 가능한 백업 폴더와 자체 파일 브라우저를 사용합니다.
     기기 권한과 선택한 파일에 대한 접근 권한을 확인하세요. 복원하기 전에 백업 이름과 프로필 수를 확인하고 작업을 승인하세요.
+
+호환되는 페어링된 StbEmu 기기에서는 [StbEmu Companion](stbemu-companion/backups.md)을 사용해 백업을 만들거나 복원할 수도 있습니다.
+
 </FAQ>

@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     Öppna [Säkerhetskopiering och återställning](/settings/backup-restore) i det omarbetade Inställningar och använd Androids dokumentväljare för att välja en fil eller en plats att spara på.
     Om ingen väljare finns tillgänglig använder appen åtkomliga säkerhetskopieringsmappar och sin filbläddrare.
     Kontrollera enhetens behörigheter och åtkomsten till den valda filen. Granska säkerhetskopians namn och antalet profiler innan du återställer och bekräfta åtgärden.
+
+Du kan också använda [StbEmu Companion](stbemu-companion/backups.md) för att skapa eller återställa säkerhetskopior på en kompatibel, parkopplad StbEmu-enhet.
+
 </FAQ>

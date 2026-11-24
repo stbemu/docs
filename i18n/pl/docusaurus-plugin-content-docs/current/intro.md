@@ -13,6 +13,10 @@ Aplikacja obsługuje obecnie emulację kilku modeli STB ukraińskiej firmy Infom
 takich jak MAG 250, MAG 270 i MAG 322. Zobacz [listę emulowanych urządzeń](/supported-devices).
 
 :::note
+Ta dokumentacja dotyczy **StbEmu 2.0.25 i nowszych wersji**. Jeśli używasz starszej wersji, zapoznaj się z dokumentacją [Starsza](/pl/legacy/).
+:::
+
+:::note
 **StbEmu** to neutralne narzędzie technologiczne i emulator sprzętu. Nie dostarcza, nie udostępnia ani nie indeksuje żadnych multimediów,
 list odtwarzania ani portali strumieniowych. Aplikacja umożliwia użytkownikom dostęp do treści, które sami legalnie nabyli.
 Twórca nie jest powiązany z żadnymi zewnętrznymi dostawcami treści.

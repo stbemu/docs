@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     Öffnen Sie in den neu gestalteten Einstellungen [Sichern und Wiederherstellen](/settings/backup-restore) und wählen Sie über die Android-Dokumentauswahl eine Datei oder einen Speicherort aus.
     Ist keine Dokumentauswahl verfügbar, verwendet die App zugängliche Sicherungsordner und ihren Dateibrowser.
     Prüfen Sie die Geräteberechtigungen und den Zugriff auf die ausgewählte Datei. Prüfen Sie vor der Wiederherstellung den Sicherungsnamen und die Anzahl der Profile und bestätigen Sie den Vorgang.
+
+Du kannst auch [StbEmu Companion](stbemu-companion/backups.md) verwenden, um auf einem kompatiblen, gekoppelten StbEmu-Gerät Sicherungen zu erstellen oder wiederherzustellen.
+
 </FAQ>

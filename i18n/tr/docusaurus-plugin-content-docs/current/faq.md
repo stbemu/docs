@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     Yeniden tasarlanan Ayarlar arayüzünde [Yedekleme ve geri yükleme](/settings/backup-restore) bölümünü açın ve bir dosya veya kayıt konumu seçmek için Android'in belge seçicisini kullanın.
     Belge seçici yoksa uygulama erişilebilir yedek klasörlerini ve kendi dosya tarayıcısını kullanır.
     Cihaz izinlerini ve seçilen dosyaya erişimi kontrol edin. Geri yüklemeden önce yedek adını ve profil sayısını inceleyip işlemi onaylayın.
+
+Uyumlu ve eşleştirilmiş bir StbEmu cihazında yedek oluşturmak veya geri yüklemek için [StbEmu Companion](stbemu-companion/backups.md) uygulamasını da kullanabilirsiniz.
+
 </FAQ>

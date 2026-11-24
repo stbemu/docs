@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     W przeprojektowanym interfejsie Ustawienia otwórz [Kopia zapasowa i przywracanie](/settings/backup-restore) i użyj systemowego okna wyboru dokumentów Androida, aby wybrać plik lub miejsce zapisu.
     Jeśli okno wyboru nie jest dostępne, aplikacja korzysta z dostępnych folderów kopii zapasowych i własnej przeglądarki plików.
     Sprawdź uprawnienia urządzenia i dostęp do wybranego pliku. Przed przywróceniem sprawdź nazwę kopii i liczbę profili, a następnie potwierdź operację.
+
+Możesz też użyć [StbEmu Companion](stbemu-companion/backups.md) do tworzenia lub przywracania kopii zapasowych na zgodnym, sparowanym urządzeniu StbEmu.
+
 </FAQ>

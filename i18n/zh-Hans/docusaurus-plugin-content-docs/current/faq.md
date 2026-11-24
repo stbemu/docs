@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     在重新设计的 设置 中，打开 [备份与恢复](/settings/backup-restore)，然后使用 Android 文档选择器选择文件或保存位置。
     如果文档选择器不可用，应用会使用可访问的备份文件夹及其文件浏览器。
     请检查设备权限以及所选文件的访问权限。还原前，请核对备份名称和配置文件数量，然后确认操作。
+
+您也可以使用 [StbEmu Companion](stbemu-companion/backups.md) 在兼容且已配对的 StbEmu 设备上创建或恢复备份。
+
 </FAQ>

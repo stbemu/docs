@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     Nas Configurações reformuladas, abra [Backup e restauração](/settings/backup-restore) e use o seletor de documentos do Android para selecionar um arquivo ou local para salvar.
     Se não houver um seletor disponível, o aplicativo usará as pastas de backup acessíveis e seu navegador de arquivos.
     Verifique as permissões do dispositivo e o acesso ao arquivo selecionado. Antes de restaurar, confira o nome do backup e a quantidade de perfis e confirme a operação.
+
+Você também pode usar o [StbEmu Companion](stbemu-companion/backups.md) para criar ou restaurar backups em um dispositivo StbEmu compatível e pareado.
+
 </FAQ>

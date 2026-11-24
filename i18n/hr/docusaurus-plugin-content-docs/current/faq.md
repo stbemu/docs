@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     U redizajniranom sučelju Postavke otvorite [Sigurnosno kopiranje i vraćanje](/settings/backup-restore) i upotrijebite Androidov alat za odabir dokumenata da odaberete datoteku ili mjesto spremanja.
     Ako alat za odabir nije dostupan, aplikacija upotrebljava dostupne mape sa sigurnosnim kopijama i vlastiti preglednik datoteka.
     Provjerite dopuštenja uređaja i pristup odabranoj datoteci. Prije vraćanja provjerite naziv sigurnosne kopije i broj profila te potvrdite radnju.
+
+Možete upotrijebiti i [StbEmu Companion](stbemu-companion/backups.md) za izradu ili vraćanje sigurnosnih kopija na kompatibilnom, uparenom StbEmu uređaju.
+
 </FAQ>

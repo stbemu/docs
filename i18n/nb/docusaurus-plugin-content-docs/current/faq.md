@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     I det nye Innstillinger-grensesnittet åpner du [Sikkerhetskopiering og gjenoppretting](/settings/backup-restore) og bruker Androids dokumentvelger til å velge en fil eller et lagringssted.
     Hvis ingen dokumentvelger er tilgjengelig, bruker appen tilgjengelige sikkerhetskopimapper og sin egen filutforsker.
     Kontroller enhetens tillatelser og tilgangen til den valgte filen. Se gjennom navnet på sikkerhetskopien og antall profiler før du bekrefter gjenopprettingen.
+
+Du kan også bruke [StbEmu Companion](stbemu-companion/backups.md) til å opprette eller gjenopprette sikkerhetskopier på en kompatibel, sammenkoblet StbEmu-enhet.
+
 </FAQ>

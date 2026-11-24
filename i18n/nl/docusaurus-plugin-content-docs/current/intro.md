@@ -13,6 +13,10 @@ De toepassing ondersteunt momenteel de emulatie van verschillende STB-modellen v
 zoals MAG 250, MAG 270 en MAG 322. Zie de [lijst met geëmuleerde apparaten](/supported-devices).
 
 :::note
+Deze documentatie geldt voor **StbEmu 2.0.25 en nieuwer**. Gebruik je een oudere versie, lees dan de documentatie [Oudere versie](/nl/legacy/).
+:::
+
+:::note
 **StbEmu** is een neutraal technisch hulpmiddel en hardware-emulator. Het biedt, host of indexeert geen media,
 afspeellijsten of streamingportalen. De app is bedoeld om gebruikers toegang te geven tot hun eigen legaal verkregen inhoud.
 De ontwikkelaar is niet verbonden aan externe aanbieders van inhoud.

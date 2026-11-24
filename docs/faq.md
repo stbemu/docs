@@ -47,4 +47,7 @@ import FAQ from '@site/src/components/FAQ';
     In the redesigned Settings, open [Backup & restore](/settings/backup-restore) and use Android's document picker to select a file or save location.
     If no picker is available, the app uses accessible backup folders and its file browser.
     Check device permissions and access to the selected file. Before restoring, review the backup name and profile count and confirm the operation.
+
+You can also use [StbEmu Companion](stbemu-companion/backups.md) to create or restore backups on a compatible paired StbEmu device.
+
 </FAQ>
