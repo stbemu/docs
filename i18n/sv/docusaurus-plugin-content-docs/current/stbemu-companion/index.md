@@ -13,8 +13,8 @@ sidebar_label: Översikt
 Enheten du vill ansluta till med StbEmu Companion måste ha **StbEmu 2.0.25 eller senare** installerat.
 :::
 
-:::note
-StbEmu Companion har ännu inte släppts för allmänheten. För att delta i betatestet, mejla [support@stbemu.com](mailto:support@stbemu.com).
+:::info
+Du kan ladda ned StbEmu Companion från [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion).
 :::
 
 Companion kräver Android 8.0 eller senare och en StbEmu-version med stöd för Companion. Anslut båda enheterna till samma nåbara lokala nätverk och aktivera tjänsten i [StbEmus Companion-inställningar](../settings/companion.md). Parkoppling ger behörighet för anslutningen. Åtgärder visas bara när den anslutna enheten och din aktuella åtkomst stöder dem.

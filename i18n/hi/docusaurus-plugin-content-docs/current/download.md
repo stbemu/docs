@@ -17,3 +17,5 @@ StbEmu दो संस्करणों में उपलब्ध है: F
 | [Google Play से डाउनलोड करें](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.free) | [Google Play से डाउनलोड करें](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.pro) |
 
 * Google Play से कोई सॉफ़्टवेयर रिमोट कंट्रोल इस्तेमाल करने से पहले जाँच लें कि वह MAG 250 का समर्थन करता है।
+
+[Google Play से StbEmu Companion डाउनलोड करें](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)

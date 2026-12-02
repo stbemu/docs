@@ -17,3 +17,5 @@ StbEmu доступен в двух версиях: Free (бесплатная) 
 | [Загрузить из Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.free) | [Загрузить из Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.pro) |
 
 * Перед использованием программного пульта из Google Play проверьте, поддерживает ли он MAG 250.
+
+[Скачать StbEmu Companion в Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)

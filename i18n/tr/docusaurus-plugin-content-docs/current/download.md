@@ -17,3 +17,5 @@ StbEmu iki sürüm halinde sunulur: Free ve Pro (ücretli).
 | [Google Play'den indir](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.free) | [Google Play'den indir](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.pro) |
 
 * Google Play'den bir yazılımsal uzaktan kumanda kullanmadan önce MAG 250'yi desteklediğinden emin olun.
+
+[StbEmu Companion uygulamasını Google Play’den indirin](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)

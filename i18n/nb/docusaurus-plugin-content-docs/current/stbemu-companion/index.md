@@ -13,8 +13,8 @@ sidebar_label: Oversikt
 Enheten du vil koble til med StbEmu Companion, må ha **StbEmu 2.0.25 eller nyere** installert.
 :::
 
-:::note
-StbEmu Companion er ennå ikke offentlig tilgjengelig. Send en e-post til [support@stbemu.com](mailto:support@stbemu.com) for å delta i betatesten.
+:::info
+Du kan laste ned StbEmu Companion fra [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion).
 :::
 
 Companion krever Android 8.0 eller nyere og en StbEmu-versjon med støtte for Companion. Koble begge enhetene til det samme tilgjengelige lokale nettverket, og aktiver tjenesten i [Companion-innstillingene i StbEmu](../settings/companion.md). Sammenkobling gir tillatelse til tilkoblingen. Handlinger vises bare når den tilkoblede enheten og din gjeldende tilgang støtter dem.

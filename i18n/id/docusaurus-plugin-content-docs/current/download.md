@@ -17,3 +17,5 @@ StbEmu tersedia dalam dua versi: Free dan Pro (berbayar).
 | [Unduh dari Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.free) | [Unduh dari Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.pro) |
 
 * Sebelum menggunakan aplikasi kendali jarak jauh dari Google Play, pastikan aplikasi tersebut mendukung MAG 250.
+
+[Unduh StbEmu Companion dari Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)

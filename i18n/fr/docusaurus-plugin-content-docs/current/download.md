@@ -17,3 +17,5 @@ StbEmu est disponible en deux versions : gratuite et Pro (payante).
 | [Télécharger sur Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.free)  | [Télécharger sur Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.pro) |
 
 * Avant d’utiliser une télécommande logicielle de Google Play, vérifiez qu’elle prend en charge MAG 250.
+
+[Télécharger StbEmu Companion sur Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)

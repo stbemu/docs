@@ -17,3 +17,5 @@ StbEmu có hai phiên bản: Free (miễn phí) và Pro (trả phí).
 | [Tải từ Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.free) | [Tải từ Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.pro) |
 
 * Trước khi dùng ứng dụng điều khiển từ Google Play, kiểm tra xem nó có hỗ trợ MAG 250 không.
+
+[Tải StbEmu Companion từ Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)
