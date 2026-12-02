@@ -13,8 +13,8 @@ sidebar_label: "Genel bakış"
 StbEmu Companion ile bağlanmak istediğiniz cihazda **StbEmu 2.0.25 veya daha yeni bir sürüm** yüklü olmalıdır.
 :::
 
-:::note
-StbEmu Companion henüz herkese açık olarak yayımlanmadı. Beta testine katılmak için [support@stbemu.com](mailto:support@stbemu.com) adresine e-posta gönderin.
+:::info
+StbEmu Companion uygulamasını [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion) üzerinden indirebilirsiniz.
 :::
 
 Companion için Android 8.0 veya üzeri ve Companion desteğine sahip bir StbEmu sürümü gerekir. İki cihazı da birbirine erişebilen aynı yerel ağa bağlayın ve [StbEmu'nun Companion ayarlarından](../settings/companion.md) hizmeti etkinleştirin. Eşleştirme bağlantıyı yetkilendirir; işlemler yalnızca bağlı cihaz ve geçerli erişim izniniz tarafından desteklendiğinde görünür.

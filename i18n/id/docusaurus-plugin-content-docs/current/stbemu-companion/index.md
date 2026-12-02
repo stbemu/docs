@@ -13,8 +13,8 @@ sidebar_label: "Ringkasan"
 Perangkat yang ingin Anda hubungkan dengan StbEmu Companion harus menjalankan **StbEmu 2.0.25 atau yang lebih baru**.
 :::
 
-:::note
-StbEmu Companion belum dirilis untuk umum. Untuk mengikuti uji beta, kirim email ke [support@stbemu.com](mailto:support@stbemu.com).
+:::info
+Anda dapat mengunduh StbEmu Companion dari [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion).
 :::
 
 Companion memerlukan Android 8.0 atau lebih baru serta versi StbEmu yang mendukung Companion. Hubungkan kedua perangkat ke jaringan lokal yang sama dan saling dapat dijangkau, lalu aktifkan layanan di [pengaturan Companion StbEmu](../settings/companion.md). Penyandingan memberikan izin untuk koneksi; tindakan hanya muncul jika didukung oleh perangkat yang terhubung dan hak akses Anda saat ini.

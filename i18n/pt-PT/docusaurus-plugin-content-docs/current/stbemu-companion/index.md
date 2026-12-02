@@ -13,8 +13,8 @@ O **StbEmu Companion** é uma aplicação Android para gerir o StbEmu a partir d
 O dispositivo ao qual pretende ligar-se com o StbEmu Companion tem de ter o **StbEmu 2.0.25 ou posterior** instalado.
 :::
 
-:::note
-O StbEmu Companion ainda não está disponível ao público. Para participar nos testes beta, envie um e-mail para [support@stbemu.com](mailto:support@stbemu.com).
+:::info
+Pode transferir o StbEmu Companion do [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion).
 :::
 
 O Companion requer Android 8.0 ou posterior e uma versão do StbEmu com suporte para Companion. Ligue ambos os dispositivos à mesma rede local acessível e ative o serviço nas [definições de Companion do StbEmu](../settings/companion.md). O emparelhamento autoriza a ligação; as ações só aparecem quando são suportadas pelo dispositivo ligado e pelo seu acesso atual.

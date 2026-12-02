@@ -13,8 +13,8 @@ sidebar_label: "개요"
 StbEmu Companion으로 연결하려는 기기에는 **StbEmu 2.0.25 이상**이 설치되어 있어야 합니다.
 :::
 
-:::note
-StbEmu Companion은 아직 정식으로 공개되지 않았습니다. 베타 테스트에 참여하려면 [support@stbemu.com](mailto:support@stbemu.com)으로 이메일을 보내 주세요.
+:::info
+[Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)에서 StbEmu Companion을 다운로드할 수 있습니다.
 :::
 
 Companion에는 Android 8.0 이상과 Companion을 지원하는 StbEmu 빌드가 필요합니다. 두 기기를 서로 통신할 수 있는 동일한 로컬 네트워크에 연결하고 [StbEmu의 Companion 설정](../settings/companion.md)에서 서비스를 켜세요. 페어링으로 연결 권한을 부여합니다. 연결된 기기와 현재 접근 권한에서 지원하는 작업만 표시됩니다.

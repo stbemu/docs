@@ -17,3 +17,5 @@ sidebar_label: Λήψη
 | [Λήψη από το Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.free) | [Λήψη από το Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.pro) |
 
 * Πριν χρησιμοποιήσετε τηλεχειριστήριο λογισμικού από το Google Play, ελέγξτε ότι υποστηρίζει το MAG 250.
+
+[Λήψη του StbEmu Companion από το Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)

@@ -13,8 +13,8 @@ sidebar_label: "نظرة عامة"
 يجب أن يكون <bdi dir="ltr">**StbEmu 2.0.25**</bdi> أو إصدار أحدث مثبتًا على الجهاز الذي تريد الاتصال به باستخدام <bdi dir="ltr">StbEmu Companion</bdi>.
 :::
 
-:::note
-لم يُطرح <bdi dir="ltr">StbEmu Companion</bdi> للجمهور بعد. للمشاركة في الاختبار التجريبي، أرسل رسالة إلى <bdi dir="ltr">[support@stbemu.com](mailto:support@stbemu.com)</bdi>.
+:::info
+يمكنك تنزيل <bdi dir="ltr">StbEmu Companion</bdi> من <bdi dir="ltr">[Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)</bdi>.
 :::
 
 يتطلب Companion إصدار Android 8.0 أو أحدث وإصدارًا من StbEmu يدعم Companion. صِل الجهازين بالشبكة المحلية نفسها بحيث يمكن لكل منهما الوصول إلى الآخر، وفعّل الخدمة في [إعدادات Companion في StbEmu](../settings/companion.md). يمنح الإقران الإذن بالاتصال؛ ولا تظهر الإجراءات إلا إذا كان الجهاز المتصل وأذونات وصولك الحالية يدعمانها.

@@ -13,8 +13,8 @@ sidebar_label: Overview
 StbEmu Companion requires **StbEmu 2.0.25 or later** on the device you want to connect to.
 :::
 
-:::note
-StbEmu Companion is not publicly released yet. To join the beta, email [support@stbemu.com](mailto:support@stbemu.com).
+:::info
+You can download StbEmu Companion from [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion).
 :::
 
 Companion requires Android 8.0 or later and a StbEmu build with Companion support. Connect both devices to the same reachable local network and enable the service in [StbEmu's Companion settings](../settings/companion.md). Pairing authorizes the connection; actions appear only when supported by the connected device and your current access.

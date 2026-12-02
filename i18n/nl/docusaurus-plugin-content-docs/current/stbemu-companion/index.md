@@ -13,8 +13,8 @@ sidebar_label: Overzicht
 Op het apparaat waarmee je via StbEmu Companion verbinding wilt maken, moet **StbEmu 2.0.25 of nieuwer** zijn geïnstalleerd.
 :::
 
-:::note
-StbEmu Companion is nog niet openbaar uitgebracht. Wil je deelnemen aan de bètatest? Mail dan naar [support@stbemu.com](mailto:support@stbemu.com).
+:::info
+Je kunt StbEmu Companion downloaden via [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion).
 :::
 
 Companion vereist Android 8.0 of hoger en een StbEmu-versie met Companion-ondersteuning. Verbind beide apparaten met hetzelfde bereikbare lokale netwerk en schakel de dienst in bij de [Companion-instellingen van StbEmu](../settings/companion.md). Koppelen geeft toestemming voor de verbinding; acties verschijnen alleen als het verbonden apparaat en uw huidige toegangsrechten ze ondersteunen.

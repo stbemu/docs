@@ -13,8 +13,8 @@ sidebar_label: "अवलोकन"
 जिस डिवाइस से आप StbEmu Companion के ज़रिए कनेक्ट करना चाहते हैं, उस पर **StbEmu 2.0.25 या बाद का संस्करण** इंस्टॉल होना चाहिए।
 :::
 
-:::note
-StbEmu Companion अभी सार्वजनिक रूप से रिलीज़ नहीं हुआ है। बीटा परीक्षण में शामिल होने के लिए [support@stbemu.com](mailto:support@stbemu.com) पर ईमेल करें।
+:::info
+आप [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion) से StbEmu Companion डाउनलोड कर सकते हैं।
 :::
 
 Companion के लिए Android 8.0 या बाद का संस्करण और Companion का समर्थन करने वाला StbEmu बिल्ड आवश्यक है। दोनों डिवाइसों को ऐसे एक ही स्थानीय नेटवर्क से कनेक्ट करें जहाँ वे एक-दूसरे तक पहुँच सकें, और [StbEmu की Companion सेटिंग्स](../settings/companion.md) में सेवा चालू करें। पेयरिंग कनेक्शन को अनुमति देती है; कार्रवाइयाँ तभी दिखती हैं जब कनेक्ट किया गया डिवाइस और आपकी मौजूदा पहुँच उनका समर्थन करते हों।

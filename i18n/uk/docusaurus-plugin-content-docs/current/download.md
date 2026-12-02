@@ -17,3 +17,5 @@ sidebar_label: Завантаження
 | [Завантажити з Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.free) | [Завантажити з Google Play](https://play.google.com/store/apps/details?id=com.mvas.stb.emu.pro) |
 
 * Перш ніж використовувати програмний пульт дистанційного керування з Google Play, перевірте, чи підтримує він MAG 250.
+
+[Завантажити StbEmu Companion з Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion)
