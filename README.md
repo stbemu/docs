@@ -3,7 +3,7 @@ The documentation website is available at [docs.stbemu.com](https://docs.stbemu.
 
 ## Documentation versions
 
-Use the version selector in the navigation bar to switch between **Latest** (the redesigned Settings interface) and **Legacy** (the previous interface). Both versions are available in English, Ukrainian, Spanish, Brazilian Portuguese, Russian, German, French, Turkish, Arabic, Polish, Italian, Indonesian, Simplified Chinese, Vietnamese, Hindi, Japanese, Korean, Greek, Dutch, Swedish, Bulgarian, European Portuguese, Norwegian Bokmål, and Croatian. Arabic uses a right-to-left layout.
+Use the version selector in the navigation bar to switch between **Latest** (the redesigned Settings interface) and **Legacy** (the previous interface). Both versions are available in English, Ukrainian, Spanish, Brazilian Portuguese, Russian, German, French, Turkish, Arabic, Polish, Italian, Indonesian, Simplified Chinese, Vietnamese, Hindi, Japanese, Korean, Greek, Dutch, Swedish, Bulgarian, European Portuguese, Norwegian Bokmål, Croatian, Romanian, Czech, Hungarian, Serbian, Hebrew, Slovak, Danish, Finnish, Persian, and Albanian. Arabic, Hebrew, and Persian use a right-to-left layout.
 
 The **StbEmu Companion** category in Latest covers the phone/tablet app, including pairing, remote control, profiles, transfers, backup files, app settings, and Android system backup. Its guides are translated into every site language.
 

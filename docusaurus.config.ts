@@ -2,6 +2,20 @@ import {themes as prismThemes} from 'prism-react-renderer';
 import type {Config} from '@docusaurus/types';
 import type * as Preset from '@docusaurus/preset-classic';
 
+const footnoteTranslations: Record<string, {label: string; backLabel: string}> = {
+  ro: {label: 'Note de subsol', backLabel: 'Înapoi la referință'},
+  cs: {label: 'Poznámky pod čarou', backLabel: 'Zpět na odkaz'},
+  hu: {label: 'Lábjegyzetek', backLabel: 'Vissza a hivatkozáshoz'},
+  sr: {label: 'Фусноте', backLabel: 'Назад на референцу'},
+  he: {label: 'הערות שוליים', backLabel: 'חזרה להפניה'},
+  sk: {label: 'Poznámky pod čiarou', backLabel: 'Späť na odkaz'},
+  da: {label: 'Fodnoter', backLabel: 'Tilbage til henvisningen'},
+  fi: {label: 'Alaviitteet', backLabel: 'Takaisin viittaukseen'},
+  fa: {label: 'پانویس‌ها', backLabel: 'بازگشت به ارجاع'},
+  sq: {label: 'Shënime në fund të faqes', backLabel: 'Kthehu te referenca'},
+};
+const footnotes = footnoteTranslations[process.env.DOCUSAURUS_CURRENT_LOCALE ?? 'en'];
+
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
 const config: Config = {
@@ -27,14 +41,22 @@ const config: Config = {
 
   onBrokenLinks: 'throw',
 
+  markdown: {
+    remarkRehypeOptions: footnotes
+      ? {footnoteLabel: footnotes.label, footnoteBackLabel: footnotes.backLabel}
+      : undefined,
+  },
+
   // Even if you don't use internationalization, you can use this field to set
   // useful metadata like html lang. For example, if your site is Chinese, you
   // may want to replace "en" with "zh-Hans".
   i18n: {
     defaultLocale: 'en',
-    locales: ['en', 'uk', 'es', 'pt-BR', 'ru', 'de', 'fr', 'tr', 'ar', 'pl', 'it', 'id', 'zh-Hans', 'vi', 'hi', 'ja', 'ko', 'el', 'nl', 'sv', 'bg', 'pt-PT', 'nb', 'hr'],
+    locales: ['en', 'uk', 'es', 'pt-BR', 'ru', 'de', 'fr', 'tr', 'ar', 'pl', 'it', 'id', 'zh-Hans', 'vi', 'hi', 'ja', 'ko', 'el', 'nl', 'sv', 'bg', 'pt-PT', 'nb', 'hr', 'ro', 'cs', 'hu', 'sr', 'he', 'sk', 'da', 'fi', 'fa', 'sq'],
     localeConfigs: {
       ar: {direction: 'rtl'},
+      he: {direction: 'rtl'},
+      fa: {direction: 'rtl'},
     },
   },
 
