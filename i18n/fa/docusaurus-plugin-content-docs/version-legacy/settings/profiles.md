@@ -133,7 +133,7 @@ sidebar_label: نمایه‌ها
 
 ##### <bdi dir="ltr">Device ID random seed</bdi> {/* #device-id-random-seed */}
 مقدار اولیهٔ تولید شناسهٔ دستگاه. در همهٔ دستگاه‌هایی که نشانی پرتال و
-نشانی <bdi dir="ltr">MAC</bdi> دارند. پس از تغییر این مقدار، **<bdi dir="ltr">Reset device ID</bdi>** را فشار دهید.
+نشانی <bdi dir="ltr">MAC</bdi> یکسان دارند از مقدار اولیهٔ یکسان استفاده کنید. پس از تغییر این مقدار، **<bdi dir="ltr">Reset device ID</bdi>** را فشار دهید.
 
 ##### <bdi dir="ltr">Device ID value</bdi> {/* #device-id-value */}
 شناسهٔ دستگاه. مقدار تولیدشده را استفاده کنید یا مقدار خودتان را وارد کنید.
