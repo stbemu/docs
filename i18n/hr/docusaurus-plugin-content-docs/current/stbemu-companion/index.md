@@ -14,7 +14,7 @@ Uređaj s kojim se želite povezati putem StbEmu Companiona mora imati instalira
 :::
 
 :::info
-StbEmu Companion možete preuzeti s [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion).
+StbEmu Companion možete preuzeti iz trgovine [Google Play](https://play.google.com/store/apps/details?id=com.mvas.stbemu.companion).
 :::
 
 Companion zahtijeva Android 8.0 ili noviji i izdanje StbEmua s podrškom za Companion. Povežite oba uređaja s istom dostupnom lokalnom mrežom i uključite uslugu u [postavkama Companiona u StbEmuu](../settings/companion.md). Uparivanje odobrava vezu; radnje se prikazuju samo ako ih podržavaju povezani uređaj i vaša trenutačna prava pristupa.
