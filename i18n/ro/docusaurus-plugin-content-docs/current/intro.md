@@ -3,6 +3,7 @@ id: intro
 slug: /
 title: Introducere
 sidebar_label: Introducere
+description: "StbEmu este o aplicație pentru Android care emulează decodoare și încarcă portaluri compatibile. Ghidul explică instalarea și configurarea."
 ---
 
 # StbEmu {/* #stbemu */}
