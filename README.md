@@ -12,3 +12,5 @@ Latest uses the main URLs, such as `/settings/` and `/uk/settings/`. Legacy uses
 See [AGENTS.md](AGENTS.md) for documentation editing and localization instructions.
 
 Run `npm run build` to build all languages and both versions, then `npm run serve -- --port 3000` to preview them together locally.
+
+The GitHub Pages workflow checks each published locale homepage and sitemap after deployment. To run the same check manually after building, use `python3 scripts/check_deployed_docs.py build`. The check compares the live site with your local build, so run it against the deployed revision.
