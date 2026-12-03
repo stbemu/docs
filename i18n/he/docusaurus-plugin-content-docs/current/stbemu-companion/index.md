@@ -3,6 +3,7 @@ id: index
 slug: /stbemu-companion
 title: StbEmu Companion
 sidebar_label: סקירה כללית
+description: "מדריך ל־StbEmu Companion: חיבור מכשירים ברשת המקומית, שליטה מרחוק, ניהול והעברת פרופילים וגיבוי."
 ---
 
 # <bdi dir="ltr">StbEmu Companion</bdi> {/* #stbemu-companion */}
